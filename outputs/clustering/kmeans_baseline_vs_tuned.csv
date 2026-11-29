@@ -1,0 +1,3 @@
+model,settings,silhouette,davies_bouldin,smallest_cluster_%,largest_cluster_%
+K-Means baseline,"k=8 (default), n_init=auto",0.13,1.9333,1.51,31.44
+K-Means tuned,"k=3, n_init=10",0.1937,1.6196,1.53,67.17
