@@ -1,0 +1,3 @@
+model,settings,silhouette,davies_bouldin,smallest_cluster_%,largest_cluster_%
+Agglomerative baseline,"k=2, ward (default)",0.1884,2.2849,29.31,70.69
+Agglomerative tuned,"k=3, ward",0.178,1.7646,1.69,70.69
