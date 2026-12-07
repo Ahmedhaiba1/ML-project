@@ -1,4 +1,4 @@
 cluster,bookings,avg_lead_time,avg_nights,avg_adr,avg_adults,share_with_kids,top_MarketSegment,top_CustomerType,top_DistributionChannel,top_Meal,cancel_rate
-0,16598,22.26,1.85,108.4,1.52,0.08,Online TA,Transient,TA/TO,BB,0.184
-1,35627,104.98,3.79,115.7,2.07,0.11,Online TA,Transient,TA/TO,BB,0.361
-2,814,36.78,1.92,0.58,1.35,0.1,Complementary,Transient,Direct,BB,0.134
+0,16567,22.39,1.85,108.27,1.52,0.07,Online TA,Transient,TA/TO,BB,0.184
+1,35471,104.69,3.79,115.87,2.07,0.11,Online TA,Transient,TA/TO,BB,0.361
+2,782,36.09,1.87,0.39,1.4,0.06,Complementary,Transient,Direct,BB,0.129
