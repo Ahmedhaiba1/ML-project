@@ -1,11 +1,10 @@
-
 from pathlib import Path
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
 # 1. Locate project and dataset
-PROJECT_DIR = Path(__file__).resolve().parent.parent
+PROJECT_DIR = Path(__file__).resolve().parent.parent.parent
 DATA_FILE = PROJECT_DIR / "data" / "H2.csv"
 
 # 2. Read original dataset (no cleaning)
@@ -90,3 +89,21 @@ df[categorical_columns].nunique().to_csv(
 
 print("\nEDA completed successfully.")
 print(f"Results saved in: {OUTPUT_DIR}")
+
+# ==================================================
+# 4. DUPLICATE ANALYSIS
+# ==================================================
+
+print("\n3. DUPLICATE ANALYSIS")
+print("-" * 40)
+
+print("Exact duplicate rows:", df.duplicated().sum())
+
+print(
+    "Rows belonging to duplicate groups:",
+    df.duplicated(keep=False).sum()
+)
+
+print("Rows after removing exact duplicates (count only):",
+      len(df.drop_duplicates()))
+

@@ -2,7 +2,7 @@
 from pathlib import Path
 import pandas as pd
 
-PROJECT_DIR = Path(__file__).resolve().parent.parent
+PROJECT_DIR = Path(__file__).resolve().parent.parent.parent
 DATA_FILE = PROJECT_DIR / "data" / "H2.csv"
 
 df = pd.read_csv(DATA_FILE)
