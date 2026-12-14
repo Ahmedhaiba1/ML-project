@@ -1,0 +1,4 @@
+cluster,bookings,avg_lead_time,avg_nights,avg_adr,avg_adults,share_with_kids,cancel_rate
+0,3993,44.06,2.36,107.88,1.56,0.08,0.211
+1,5850,102.68,3.75,118.54,2.13,0.11,0.372
+2,157,26.87,1.84,1.99,1.46,0.03,0.127
