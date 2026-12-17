@@ -1,0 +1,4 @@
+cluster,bookings,avg_lead_time,avg_nights,avg_adr,avg_adults,share_with_kids,avg_confidence,top_MarketSegment,top_CustomerType,top_DistributionChannel,top_Meal,cancel_rate
+0,3014,23.02,2.0,72.95,1.23,0.01,1.0,Corporate,Transient,Corporate,BB,0.122
+1,4767,86.68,3.36,152.53,1.87,1.0,1.0,Online TA,Transient,TA/TO,BB,0.349
+2,45258,80.8,3.21,109.92,1.93,0.01,1.0,Online TA,Transient,TA/TO,BB,0.309
