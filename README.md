@@ -8,7 +8,7 @@ CSE382 Introduction to Machine Learning, end-to-end project on the City Hotel (H
 - **Clustering:** find booking / customer segments without using any outcome
 
 **GitHub repository:** https://github.com/Ahmedhaiba1/ML-project
-**Submitted commit SHA:** `PASTE-THE-SHA-HERE`
+**Submitted commit SHA:** `69d6b0f099946df5fafbd70a797ae324a1ceed5e`
 
 ## Team
 
