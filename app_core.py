@@ -156,16 +156,24 @@ def booking_sidebar(options):
         "PreviousBookingsNotCanceled": int(prev_ok), "DaysInWaitingList": int(waiting),
     }
 
+
+# Week number counted like the dataset: weeks start on Sunday and 1 January is always in week 1
+def week_number(day):
+    jan_first = date(day.year, 1, 1)
+    days_before = (jan_first.weekday() + 1) % 7      # days from Sunday to 1 January
+    return (day.timetuple().tm_yday - 1 + days_before) // 7 + 1
+
+
 # Turn the booking into one table row with the exact columns the models were trained on.
 def to_model_row(booking):
     arrival = booking["arrival"]
     nights = booking["nights"]
 
-    # Count how many nights of the stay are Saturday or Sunday
+    # Count the weekend nights like the dataset: checked on all bookings, it counts Sunday and Monday nights
     weekend_nights = 0
     for i in range(nights):
         night = arrival + timedelta(days=i)
-        if night.weekday() in (5, 6):
+        if night.weekday() in (6, 0):
             weekend_nights += 1
 
     # Start from the booking values, without "arrival" and "nights" (the models don't know these names)
@@ -176,7 +184,7 @@ def to_model_row(booking):
     # Add the date parts the models use
     row["ArrivalDateYear"] = arrival.year
     row["ArrivalDateMonth"] = MONTHS[arrival.month - 1]
-    row["ArrivalDateWeekNumber"] = arrival.isocalendar().week
+    row["ArrivalDateWeekNumber"] = week_number(arrival)
     row["ArrivalDateDayOfMonth"] = arrival.day
     row["ArrivalWeekday"] = arrival.weekday()
 
