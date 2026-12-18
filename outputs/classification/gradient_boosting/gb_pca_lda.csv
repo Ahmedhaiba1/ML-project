@@ -1,0 +1,4 @@
+,accuracy,precision,recall,f1,roc_auc
+Original (tuned),0.73,0.533,0.832,0.65,0.842
+PCA (95%),0.719,0.523,0.803,0.633,0.823
+LDA (1 component),0.67,0.473,0.809,0.597,0.776

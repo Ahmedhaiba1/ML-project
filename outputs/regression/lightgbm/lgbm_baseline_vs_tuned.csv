@@ -1,0 +1,4 @@
+,MAE,RMSE,R2
+Always guess the average,31.46,41.27,-0.0
+LightGBM (baseline),10.57,16.75,0.835
+LightGBM (tuned),8.56,14.96,0.869

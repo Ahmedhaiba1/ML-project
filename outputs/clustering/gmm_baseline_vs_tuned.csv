@@ -1,0 +1,3 @@
+model,settings,silhouette,davies_bouldin,smallest_cluster_%,largest_cluster_%
+GMM baseline,"k=8, full (default)",0.0255,3.6777,1.68,34.28
+GMM tuned,"k=7, spherical, reg_covar=0.01, n_init=10",0.1119,1.9182,1.56,24.88

@@ -1,0 +1,4 @@
+,accuracy,precision,recall,f1,roc_auc
+Always guess cancelled,0.302,0.302,1.0,0.464,0.5
+Random Forest (baseline),0.756,0.582,0.678,0.627,0.831
+Random Forest (tuned),0.747,0.559,0.776,0.65,0.842

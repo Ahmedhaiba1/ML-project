@@ -1,0 +1,24 @@
+removed column,MAE change,MAE spread,RMSE change,RMSE spread,decision
+LeadTime,2.911,0.108,2.721,0.069,keep
+ReservedRoomType,1.666,0.063,2.434,0.185,keep
+Agent,1.891,0.089,2.042,0.162,keep
+Meal,1.738,0.076,1.783,0.104,keep
+Adults,1.411,0.023,1.562,0.07,keep
+ArrivalDateYear,1.518,0.147,1.536,0.228,keep
+Children,0.332,0.089,0.342,0.062,keep
+ArrivalDateWeekNumber,0.254,0.051,0.208,0.098,keep
+ArrivalDateMonth,0.101,0.053,0.107,0.102,keep
+ArrivalDateDayOfMonth,0.072,0.053,0.069,0.108,keep
+Company,0.031,0.118,0.044,0.069,drop
+StaysInWeekendNights,0.059,0.123,0.032,0.162,drop
+ArrivalWeekday,-0.023,0.073,0.008,0.154,drop
+StaysInWeekNights,0.029,0.055,0.005,0.115,drop
+MarketSegment,0.03,0.051,0.003,0.112,drop
+PreviousBookingsNotCanceled,-0.041,0.085,-0.018,0.114,drop
+PreviousCancellations,-0.02,0.075,-0.038,0.138,drop
+DepositType,-0.039,0.07,-0.043,0.112,drop
+IsRepeatedGuest,-0.016,0.066,-0.044,0.063,drop
+DistributionChannel,-0.04,0.084,-0.048,0.102,drop
+CustomerType,0.002,0.079,-0.063,0.133,drop
+Babies,-0.06,0.05,-0.069,0.082,drop
+Country,-0.093,0.073,-0.071,0.109,drop

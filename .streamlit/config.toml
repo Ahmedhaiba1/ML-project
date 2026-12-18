@@ -1,0 +1,26 @@
+# App colours: deep teal and champagne gold on warm ivory
+[theme]
+base = "light"
+primaryColor = "#0E6B68"
+backgroundColor = "#FAF7F2"
+secondaryBackgroundColor = "#F0EAE0"
+textColor = "#1F2A30"
+linkColor = "#0E6B68"
+borderColor = "#E2D9CB"
+showWidgetBorder = true
+baseRadius = "0.65rem"
+font = "sans-serif"
+headingFont = "serif"
+headingFontWeights = 600
+metricValueFontWeight = 600
+dataframeHeaderBackgroundColor = "#EDE4D6"
+greenColor = "#2E7D5B"
+redColor = "#B4483A"
+chartCategoricalColors = ["#0E6B68", "#C9973F", "#3F6E8C", "#B5654A", "#6E8B5E", "#7A6A8F"]
+
+[theme.sidebar]
+backgroundColor = "#123F3D"
+secondaryBackgroundColor = "#1B4F4C"
+textColor = "#F3EEE4"
+primaryColor = "#D8B26E"
+borderColor = "#2D615D"

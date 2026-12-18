@@ -1,0 +1,2 @@
+model,MAE,MSE,RMSE,R2,tuning_time_s,refit_time_s
+LightGBM (tuned),8.4,209.7,14.48,0.879,468,9.1

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+
+# trained models are regenerated with main.py (not submitted, per the project rules)
+artifacts/**/*.joblib

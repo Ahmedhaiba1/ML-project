@@ -1,0 +1,2 @@
+model,MAE,MSE,RMSE,R2
+XGBoost (tuned),9.07,232.7,15.26,0.865

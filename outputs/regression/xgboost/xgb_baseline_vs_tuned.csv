@@ -1,0 +1,4 @@
+,MAE,RMSE,R2
+Always guess the average,31.46,41.27,-0.0
+XGBoost (baseline),9.6,15.87,0.852
+XGBoost (tuned),8.56,14.88,0.87

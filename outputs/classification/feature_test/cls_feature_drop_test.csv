@@ -1,0 +1,26 @@
+removed column,F1 loss,F1 spread,AUC loss,AUC spread,decision
+Country,0.05,0.0072,0.0645,0.0034,keep
+Agent,0.0231,0.0007,0.0221,0.0008,keep
+LeadTime,0.0174,0.0033,0.0156,0.0023,keep
+CustomerType,0.0104,0.0016,0.0067,0.0009,keep
+PreviousCancellations,0.0045,0.0025,0.006,0.002,keep
+ArrivalDateYear,0.0034,0.0031,0.0041,0.0011,keep
+PreviousBookingsNotCanceled,-0.0001,0.0036,0.0012,0.0009,keep
+DepositType,-0.0011,0.0034,0.0008,0.0018,drop
+ReservedRoomType,-0.0005,0.0035,0.0007,0.0016,drop
+StaysInWeekNights,-0.0013,0.0031,0.0006,0.0007,drop
+Company,0.0003,0.0036,0.0005,0.0011,drop
+ADR,0.0002,0.0014,0.0002,0.0014,drop
+Adults,0.0007,0.0028,0.0002,0.0015,drop
+IsRepeatedGuest,-0.0001,0.0016,0.0001,0.0007,drop
+Meal,0.0,0.0035,-0.0,0.0009,drop
+Children,0.0003,0.003,-0.0001,0.0016,drop
+ArrivalWeekday,-0.0002,0.0035,-0.0002,0.0015,drop
+DistributionChannel,-0.0004,0.0029,-0.0002,0.0014,drop
+DaysInWaitingList,-0.0008,0.0024,-0.0002,0.0008,drop
+Babies,-0.0,0.0025,-0.0002,0.0011,drop
+StaysInWeekendNights,-0.0004,0.0034,-0.0003,0.0013,drop
+ArrivalDateWeekNumber,-0.0009,0.0024,-0.0004,0.0013,drop
+ArrivalDateDayOfMonth,-0.0012,0.0034,-0.0005,0.0011,drop
+MarketSegment,-0.0004,0.0048,-0.0005,0.0012,drop
+ArrivalDateMonth,-0.0021,0.0032,-0.001,0.0013,drop

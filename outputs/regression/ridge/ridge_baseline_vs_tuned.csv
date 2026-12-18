@@ -1,0 +1,4 @@
+,MAE,RMSE,R2
+Always guess the average,31.46,41.27,-0.0
+Ridge (baseline),14.44,20.93,0.743
+Ridge (tuned),14.44,20.93,0.743
